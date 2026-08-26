@@ -1,0 +1,9 @@
+{
+    title: "Restaurant Promotional Reel",
+    category: "Instagram Reel",
+    thumbnail: "/portfolio/restaurant.jpg",
+    mediaType: "instagram",
+    mediaUrl: "https://www.instagram.com/reel/XXXXXXXX/",
+    client: "ABC Restaurant",
+    year: "2026"
+}
